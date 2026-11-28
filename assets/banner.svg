@@ -24,16 +24,19 @@
     .bg { fill: #0d1117; }
     .fg { fill: #e6edf3; }
     .dim { fill: #8b949e; }
+    .edge { stroke: #30363d; }
     .grid { opacity: 0.5; }
     @media (prefers-color-scheme: light) {
       .bg { fill: #ffffff; }
       .fg { fill: #0d1117; }
       .dim { fill: #57606a; }
+      .edge { stroke: #d0d7de; }
       .grid { opacity: 0.75; }
     }
   </style>
 
   <rect class="bg" width="900" height="220" rx="14"/>
+  <rect class="bg edge" x="0.5" y="0.5" width="899" height="219" rx="14" fill="none" stroke-width="1"/>
   <rect class="grid" width="900" height="220" rx="14" fill="url(#dots)"/>
 
   <text class="fg" x="56" y="120" textLength="360" lengthAdjust="spacingAndGlyphs"
@@ -46,7 +49,7 @@
     </rect>
   </g>
 
-  <rect class="fg" x="430" y="74" width="7" height="48" rx="2">
+  <rect class="fg" x="438" y="74" width="7" height="48" rx="2">
     <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
   </rect>
 
